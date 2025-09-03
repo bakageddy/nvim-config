@@ -100,9 +100,6 @@ return require('packer').startup(function(use)
 			{'jay-babu/mason-nvim-dap.nvim'},
 		}
 	}
-	use {
-		'mfussenegger/nvim-jdtls'
-	}
 
 	use {
 		"nvimtools/none-ls.nvim"
@@ -146,6 +143,6 @@ return require('packer').startup(function(use)
 	use 'ellisonleao/gruvbox.nvim'
 	use 'miikanissi/modus-themes.nvim'
 	use 'rebelot/kanagawa.nvim'
-	use 'oahlen/iceberg.nvim'
+	use 'craftzdog/solarized-osaka.nvim'
 	use 'webhooked/kanso.nvim'
 end)
